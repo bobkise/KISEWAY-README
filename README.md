@@ -1,8 +1,11 @@
 <h1 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/kiseway-dark.svg">
-    <img src="assets/kiseway-light.svg" width="228" alt="KISEWAY">
-  </picture>
+  <a href="https://bobkise.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/kiseway-dark.svg">
+      <img src="assets/kiseway-light.svg" width="228" alt="KISEWAY">
+    </picture><br>
+    데모 체험하기
+  </a>
 </h1>
 
 <p align="center"><strong>의료 특화 AI 게이트웨이</strong></p>
@@ -106,3 +109,5 @@ PDF를 읽고 개인정보를 가리기까지 걸린 시간의 중앙값은 일�
 **BoB 15기 보안제품개발 · 팀 기세**
 
 팀 기세는 [Agentgateway 포크](https://github.com/guswl03/agentgateway/commit/75e22f2e5ae68bcca34af0e2052dd7fc6e62f8cd)를 바탕으로 Rust 게이트웨이를 개발했습니다. 관리 콘솔에는 React와 TypeScript를, 모델 어댑터와 파일 처리 서비스에는 Python을 사용했습니다.
+
+**[KISEWAY 데모 사이트 · bobkise.github.io](https://bobkise.github.io/)**
